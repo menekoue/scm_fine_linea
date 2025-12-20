@@ -1,0 +1,169 @@
+<mvc:View
+    xmlns="sap.m"
+    xmlns:t="sap.ui.table"
+    xmlns:f="sap.ui.layout.form"
+    xmlns:l="sap.ui.layout"
+    xmlns:mvc="sap.ui.core.mvc"
+    xmlns:u="sap.ui.unified"
+    xmlns:core="sap.ui.core"
+    xmlns:footerbar="sap.ushell.ui.footerbar"
+    xmlns:fb="sap.ui.comp.filterbar"
+    xmlns:h="sap.f"
+    controllerName="scm.finelinea.scmfinelinea.controller.Quality"
+    height="100%">
+    <Page title="Quality Management a fine linea" navButtonPress="onNavBack" showNavButton="true" busy="{viewModel>/busy}" busyIndicatorDelay="{viewModel>/delay}">
+        <content>             
+           <l:VerticalLayout >
+           <l:HorizontalLayout ></l:HorizontalLayout >
+            <l:HorizontalLayout >
+            <VBox>
+           	<Label	text="CDL"	labelFor="workcenter" design="Bold" />
+            <Label id="workcenter" text="SCM" design="Bold" class="custom-font-20"  />           
+            </VBox>
+
+         <VBox class="sapUiSmallMargin">            
+        </VBox>
+            <VBox>
+            <Label	text="ORDINE"	labelFor="order" design="Bold" />
+            <Label id="order" text="" design="Bold" class="custom-font-20" />
+            <Input id="orderPrevious" visible="false" />
+            </VBox>
+             <VBox class="sapUiSmallMargin">            
+        </VBox>
+            <VBox>
+            <Label	text="MATERIALE"	labelFor="material" design="Bold" />
+            <Label id="material" text="" design="Bold" class="custom-font-20"/>
+            </VBox>
+            <VBox class="sapUiSmallMargin">            
+                    </VBox>
+            <VBox>
+            <Label	text="DESCRIZIONE" labelFor="description" design="Bold" />
+            <Label id="description" text="" design="Bold" class="custom-font-20"/>
+            </VBox>
+            <VBox class="sapUiSmallMargin">            
+                    </VBox>
+            <VBox>
+            <Label	text="SERIALE"	labelFor="sfc" design="Bold" />
+            <Label id="sfc" text="" design="Bold" class="custom-font-20"/>
+            <Input id="orderPedana" visible="false" />
+            </VBox>
+            <VBox class="sapUiSmallMargin">            
+            </VBox>
+            <VBox>
+            <Label	text="QUANTITA"	labelFor="quantita" design="Bold" />
+            <Label id="quantita" text="" design="Bold" class="custom-font-20"/>
+            </VBox>
+            <VBox class="sapUiSmallMargin">            
+            </VBox>
+            <Button text="Stampa" press="onPrintPress" type="Emphasized" icon="sap-icon://print" class="custom-button"/>
+             </l:HorizontalLayout >                
+             <l:HorizontalLayout ></l:HorizontalLayout >   
+                <HBox>
+                 
+                  <VBox>              
+                 <t:Table id="tbCaratteristiche" enableSelectAll="false" selectionMode="None">
+                    <t:toolbar>
+                        <OverflowToolbar  height="30px">
+                            <content>
+                                <Title id="tbCaratteristicheTitle" text="Lista Caratteristiche" titleStyle="Auto"  textAlign="Center" visible="true" wrapping="false" />
+                                <ToolbarSpacer width="" />
+                                </content>
+                        </OverflowToolbar>
+                    </t:toolbar>
+                    <t:columns>                       
+                        <t:Column width="160px">
+                            <Label text="Inspection Characteristic" wrapping="true" />
+                            <t:template>
+                                <Text text="{Caratteristica}" wrapping="true" class="smallChar"/>
+                            </t:template>
+                        </t:Column>
+                        <t:Column width="160px">
+                            <Label text="Inspection Result" wrapping="true" />
+                            <t:template>
+                                <Text text="{Valore}" wrapping="true" class="smallChar" />
+                            </t:template>
+                        </t:Column>                                           
+                    </t:columns>                   
+                </t:Table> 
+                <Toolbar>
+                  <ToolbarSpacer></ToolbarSpacer>
+                  <ToolbarSpacer></ToolbarSpacer>
+                <ToolbarSpacer/>
+               <Button enabled="false" id="primaScelta" text="1a SCELTA" press="onPrimaScelta" type="Emphasized" icon="sap-icon://accept" class="custom-button-action"/>
+                <ToolbarSpacer/>
+                <ToolbarSpacer></ToolbarSpacer>
+                <ToolbarSpacer></ToolbarSpacer>
+                <ToolbarSpacer></ToolbarSpacer>
+                <Button enabled="false" id ="terzaScelta"  text="3a SCELTA" press="onTerzaScelta" type="Emphasized" icon="sap-icon://quality-issue" class="custom-button-action-2"/>
+           <ToolbarSpacer/>
+           <ToolbarSpacer></ToolbarSpacer>
+                <ToolbarSpacer></ToolbarSpacer>
+                <ToolbarSpacer></ToolbarSpacer>
+            <Button enabled="false" id ="raffilo"  text="RAFFILO" press="onRaffilo" type="Emphasized" icon="sap-icon://activate" class="custom-button-action-red"/>
+           <ToolbarSpacer></ToolbarSpacer>
+                <ToolbarSpacer></ToolbarSpacer>
+                <ToolbarSpacer></ToolbarSpacer>
+            </Toolbar>
+                </VBox> 
+                 <l:VerticalLayout ></l:VerticalLayout> 
+                <l:VerticalLayout ></l:VerticalLayout> 
+                 <l:VerticalLayout ></l:VerticalLayout>
+                <ToolbarSpacer></ToolbarSpacer>
+                  <ToolbarSpacer></ToolbarSpacer>
+                   
+                        <l:HorizontalLayout >
+                    <Text text="┊" class="middleChar"/> 
+                    <Text text="┊" class="middleChar"/> 
+                    <Text text="┊" class="middleChar"/> 
+                    <Text text="┊" class="middleChar"/> 
+                    <Text text="┊" class="middleChar"/> 
+                    <Text text="┊" class="middleChar"/> 
+               
+                
+               </l:HorizontalLayout>
+                 <t:Table id="tbDifetti"  visibleRowCount="20" enableSelectAll="false" selectionMode="Multitoggle" rowSelectionChange = "onDefectSelect" >
+                    <t:toolbar>
+                        <OverflowToolbar  height="30px">
+                            <content>
+                                <Title id="tbDifettiTitle" text="DIFETTO 1" titleStyle="Auto" width="auto" textAlign="Begin" visible="true" wrapping="false" />
+                               
+                                </content>
+                        </OverflowToolbar>
+                    </t:toolbar>
+                    <t:columns>                       
+                        <t:Column width="160px">
+                            <Label text="Code Group" wrapping="true" />
+                            <t:template>
+                                <Text text="{Code}" wrapping="true" class="smallChar"/>
+                            </t:template>
+                        </t:Column>
+                        <t:Column width="160px">
+                            <Label text="Code Text" wrapping="true" />
+                            <t:template>
+                                <Text text="{Kurztext}" wrapping="true" class="smallChar" />
+                            </t:template>
+                        </t:Column>
+                        <t:Column width="90px">
+                            <Label text="Valutation" wrapping="true"  />
+                            <t:template>
+                                <core:Icon id="icon1" src="{Valutation}" color="#007bff" />
+                            </t:template>
+                        </t:Column>                                           
+                    </t:columns>                   
+                </t:Table>               
+               
+                </HBox>
+             <HBox>
+                 
+        </HBox>
+       </l:VerticalLayout> 
+        </content>
+        <footer>
+            <Toolbar>
+                <!--<ToolbarSpacer/>-->
+                <!--<Button text="{i18n>Save}" press="btSavePress" type="Emphasized" icon="sap-icon://save" visible="{viewModel>/btSaveVisible}"/>-->
+                <!--<Button text="{i18n>Clear}" press="btClearChangesPress" type="Emphasized" icon="sap-icon://sys-cancel" visible="{viewModel>/btClearVisible}"/>-->
+            </Toolbar>
+        </footer>
+    </Page>
+</mvc:View>

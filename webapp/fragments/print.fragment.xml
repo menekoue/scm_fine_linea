@@ -1,0 +1,19 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:t="sap.ui.table" xmlns:f="sap.ui.layout.form" xmlns:core="sap.ui.core" xmlns:form="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns:micro="sap.suite.ui.microchart">
+    <Dialog title="{i18n>Stampa Tagliando}" contentWidth="400px" class="sapUiPopupWithPadding" icon=""    
+    beforeOpen="" afterOpen=""
+		beforeClose="" afterClose="handleAfterClose">
+        <content>
+             <VBox>          
+            <Label	text="Pedana" labelFor="pedana" design="Bold" />
+            <Input 	id="pedana" visible="true" enabled="false"/>  
+            <Label	text="Ordine" labelFor="orderToprint" design="Bold" />
+            <Input id="orderToprint" ></Input>            
+             </VBox>     
+        </content>
+        <buttons>
+           <Button text="{i18n>OK}" icon="sap-icon://accept" press="handleBtOk" /> 
+            <Button text="{i18n>Chiudere}" icon="sap-icon://decline" press="handleBtClose" />
+            <Button text="{i18n>Cancel.}" icon="sap-icon://write-new" press="handleBtClear" />           
+        </buttons>
+    </Dialog>
+</core:FragmentDefinition>
