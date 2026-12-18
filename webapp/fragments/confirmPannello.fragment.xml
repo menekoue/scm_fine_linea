@@ -1,0 +1,41 @@
+<core:FragmentDefinition 
+    xmlns="sap.m" 
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout">
+
+    <Dialog 
+        id="confirmPannelloDialog"
+        title="Confirm Panel"
+        contentWidth="400px"
+        contentHeight="500px"
+        class="sapUiPopupWithPadding">
+
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <l:VerticalLayout class="sapUiTinyMargin">
+                    <Label text="Immagine" design="Bold" />
+                    <BusyIndicator id="confirmPannelloBusy" size="2rem" visible="false" />
+                    <Image id="confirmPannelloImage" width="100%" height="120px" class="panel-image-placeholder" />
+                </l:VerticalLayout>
+                <l:VerticalLayout class="sapUiTinyMargin">
+                    <Label id="confirmCodiceDecorativo" text="Codice Decorativo" design="Bold" />
+                    <Text id="confirmCodiceDecorativoText" text="" />
+                </l:VerticalLayout>
+                <l:VerticalLayout class="sapUiTinyMargin">
+                    <Text id="confirmDescrizioneText" text="" wrapping="true" class="confirm-description" />
+                </l:VerticalLayout>
+                <l:VerticalLayout class="sapUiTinyMargin">
+                    <Text text="Confermi ?" class="confirm-section-title" />
+                    <HBox justifyContent="Center" alignItems="Center" width="100%" class="confirm-buttons-row" height="100px">
+                        <Button id="confirmYes" text="SI" type="Emphasized" press="_handleConfirmPanelYes" class="confirm-button-yes" />
+                        <Button id="confirmNo" text="NO" type="Emphasized" press="_handleConfirmPanelNo" class="confirm-button-no" />
+                    </HBox>
+                </l:VerticalLayout>
+            </VBox>
+        </content>
+        <buttons>
+            <Button text="Chiudi" icon="sap-icon://decline" press="_handleConfirmPanelClose" />
+        </buttons> 
+    </Dialog>
+
+</core:FragmentDefinition>

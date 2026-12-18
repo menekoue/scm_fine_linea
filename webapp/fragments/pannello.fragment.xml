@@ -1,0 +1,44 @@
+<core:FragmentDefinition 
+    xmlns="sap.m" 
+    xmlns:core="sap.ui.core"
+    xmlns:l="sap.ui.layout">
+
+    <Dialog 
+        id="pannelloDialog"
+        title="Inserire caratteristiche pannello"
+        contentWidth="400px"
+        class="sapUiPopupWithPadding">
+
+        <content>
+            <VBox class="sapUiSmallMargin">
+                <l:VerticalLayout class="sapUiTinyMargin">
+                    <Label text="Decorativo" design="Bold" />
+                    <Input id="decorativoId" />
+                </l:VerticalLayout>
+                <l:VerticalLayout class="sapUiTinyMargin">
+                    <Label text="Finitura" design="Bold" />
+                    <Input id="finituraId" />
+                </l:VerticalLayout>
+                <l:VerticalLayout class="sapUiTinyMargin">
+                    <Label text="Tipologia" design="Bold" />
+                    <Input id="tipologiaId" />
+                </l:VerticalLayout>
+                <l:VerticalLayout class="sapUiTinyMargin">
+                    <Label text="Formato" design="Bold" />
+                    <Input id="formatoId" enabled="false" />
+                </l:VerticalLayout>
+            </VBox>
+        </content>
+
+        <buttons>
+            <Button text="Conferma" 
+                    icon="sap-icon://accept" 
+                    press="_handlePannelloOk" />
+            <Button text="Chiudi" 
+                    icon="sap-icon://decline" 
+                    press="_handlePannelloClose" />
+        </buttons>
+
+    </Dialog>
+
+</core:FragmentDefinition>

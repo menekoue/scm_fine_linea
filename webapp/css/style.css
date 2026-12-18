@@ -3,6 +3,7 @@
         overflow-x: auto;
     }
 }
+
 .green {
     background-color: rgba(12, 183, 72, 0.426);
 }
@@ -30,12 +31,15 @@ tr[data-background="C300"] {
 .redBackground {
     background-color: rgb(255, 190, 190) !important;
 }
+
 .yellowBackground {
     background-color: rgb(255, 253, 190) !important;
 }
+
 .whiteBackground {
     background-color: #FFFFFF !important;
 }
+
 .bigChar {
     font-size: 100px;
 }
@@ -43,6 +47,7 @@ tr[data-background="C300"] {
 .middleChar {
     font-size: 50px;
 }
+
 .smallChar {
     font-size: 15px;
 }
@@ -91,10 +96,12 @@ tr[data-background="C300"] {
     -webkit-font-smoothing: antialiased;
     -moz-osx-font-smoothing: grayscale;
 }
+
 .icon-carello_ink .path1:before {
     content: "\e900";
     color: rgb(254, 254, 254);
 }
+
 .icon-carello_ink .path1:before {
     content: "\e900";
     color: rgb(254, 254, 254);
@@ -141,77 +148,164 @@ tr[data-background="C300"] {
     margin-left: -1.037109375em;
     color: rgb(55, 71, 103);
 }
-.myButtonStyle{
+
+.myButtonStyle {
 
     color: red !important;
-    
-    }
-.blink_me {
-        animation: blinker 1s linear infinite !important;
-        border-color: red !important;
-        border: 4px solid red !important;
-        
-      }
-.blink_me_button > span {
-        animation: blinker 1s linear infinite !important;
-        border-color: rgba(239, 136, 11, 0.89) !important;
-        border: 4px solid rgba(239, 136, 11, 0.89) !important;
-        height: 3.5rem !important;
-        width: 7.5rem !important;
-        margin-right: 8px !important;
-        margin-bottom: 8px !important;
-        font-size: 50px !important;
-        background-color: rgba(239, 136, 11, 0.89)!important;
-      }     
-@keyframes blinker {
-        50% {
-          opacity: 0;
-        }
-      }
-      .custom-button-action > span {
-        height: 3rem !important;
-        width: 10rem !important;
-        margin-right: 8px !important;
-        margin-bottom: 8px !important;
-        font-size: 20px !important;
-        
-        background-color: rgba(149, 216, 78, 0.89)!important;
-    }
-    .custom-font-20 {        
-        font-size: 100% !important; 
-        font-weight: bold;     
-        color:rgb(57, 57, 59)  
-       
-    }
-    .custom-button-action-red > span {
-        height: 3rem !important;
-        width: 10rem !important;
-        margin-right: 8px !important;
-        margin-bottom: 8px !important;
-        font-size: 20px !important;
-        background-color: rgba(236, 90, 90, 0.89)!important;
-    }
-    .custom-button-action-blu > span {      
-        background-color: rgba(65, 88, 204, 0.89)!important;
-    }
-    .custom-button-action-2 > span {
-        height: 3rem !important;
-        width: 10rem !important;
-        margin-right: 8px !important;
-        margin-bottom: 8px !important;
-        font-size: 20px !important;
-        background-color: hsl(53, 96%, 39%)!important;
-    }
-    .custom-button > span {
-        height: 3rem !important;  
-        width: 10rem !important;  
-    }
-    
-    .custom-table {
-        font-size: 200%;
-        font-weight: bold;        
-    }
 
-.sapMListTblCell{
-        height: 90px; 
+}
+
+.blink_me {
+    animation: blinker 1s linear infinite !important;
+    border-color: red !important;
+    border: 4px solid red !important;
+
+}
+
+.blink_me_button>span {
+    animation: blinker 1s linear infinite !important;
+    border-color: rgba(239, 136, 11, 0.89) !important;
+    border: 4px solid rgba(239, 136, 11, 0.89) !important;
+    height: 3.5rem !important;
+    width: 7.5rem !important;
+    margin-right: 8px !important;
+    margin-bottom: 8px !important;
+    font-size: 50px !important;
+    background-color: rgba(239, 136, 11, 0.89) !important;
+}
+
+@keyframes blinker {
+    50% {
+        opacity: 0;
     }
+}
+
+.custom-button-action>span {
+    height: 3rem !important;
+    width: 10rem !important;
+    margin-right: 8px !important;
+    margin-bottom: 8px !important;
+    font-size: 20px !important;
+
+    background-color: rgba(149, 216, 78, 0.89) !important;
+}
+
+.custom-font-20 {
+    font-size: 100% !important;
+    font-weight: bold;
+    color: rgb(57, 57, 59)
+}
+
+.custom-button-action-red>span {
+    height: 3rem !important;
+    width: 10rem !important;
+    margin-right: 8px !important;
+    margin-bottom: 8px !important;
+    font-size: 20px !important;
+    background-color: rgba(236, 90, 90, 0.89) !important;
+}
+
+.custom-button-action-blu>span {
+    background-color: rgba(65, 88, 204, 0.89) !important;
+}
+
+.custom-button-action-2>span {
+    height: 3rem !important;
+    width: 10rem !important;
+    margin-right: 8px !important;
+    margin-bottom: 8px !important;
+    font-size: 20px !important;
+    background-color: hsl(53, 96%, 39%) !important;
+}
+
+.custom-button>span {
+    height: 3rem !important;
+    width: 10rem !important;
+}
+
+.panel-image-placeholder {
+    border: 1px solid #c4c4c4;
+    background-color: #f5f5f5;
+    object-fit: contain;
+    margin-top: 0.5rem;
+}
+
+.confirm-section-title {
+    font-size: 1.1rem !important;
+    font-weight: bold !important;
+    margin-bottom: 0.5rem !important;
+}
+
+.confirm-description {
+    font-size: 1rem !important;
+    margin-top: 0.25rem !important;
+}
+
+.confirm-buttons-row {
+    margin-top: 0.75rem !important;
+    justify-content: center !important;
+    align-items: center !important;
+    gap: 10rem !important;      /* prima era 1.2rem, troppo poco */
+    flex-wrap: nowrap !important;
+    width: 100% !important;
+    display: flex !important;
+}
+
+.confirm-button-yes,
+.confirm-button-no {
+    min-width: auto !important;
+    width: 3.5rem !important;
+    height: 3.5rem !important;
+    border-radius: 50% !important;
+    overflow: hidden !important;
+    box-shadow: none !important;
+    border: none !important;
+    padding: 0 !important;
+}
+
+.confirm-button-yes>span,
+.confirm-button-no>span {
+    height: 100% !important;
+    width: 100% !important;
+    min-width: auto !important;
+    border-radius: 50% !important;
+    font-size: 1.3rem !important;
+    line-height: 3.5rem !important;
+    text-align: center !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+}
+
+.confirm-button-yes,
+.confirm-button-yes>span {
+    background-color: rgba(12, 183, 72, 0.89) !important;
+    color: #ffffff !important;
+}
+
+.confirm-button-no,
+.confirm-button-no>span {
+    background-color: rgba(236, 90, 90, 0.89) !important;
+    color: #ffffff !important;
+}
+
+.custom-table {
+    font-size: 200%;
+    font-weight: bold;
+}
+
+.sapMListTblCell {
+    height: 90px;
+}
+@keyframes blinkRed {
+    0%   { opacity: 1; }
+    50%  { opacity: 0; }
+    100% { opacity: 1; }
+}
+
+.blinkingWarning {
+    color: red;
+    font-weight: bold;
+    font-size: 16px;
+    text-align: center;
+    animation: blinkRed 1s infinite;
+}

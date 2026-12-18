@@ -1,0 +1,20 @@
+<core:FragmentDefinition xmlns="sap.m" xmlns:t="sap.ui.table" xmlns:f="sap.ui.layout.form" xmlns:core="sap.ui.core" xmlns:form="sap.ui.layout.form" xmlns:l="sap.ui.layout" xmlns:micro="sap.suite.ui.microchart">
+    <Dialog id="closeHUDialog" title="{i18n>Pedana finita}" contentWidth="400px" class="sapUiPopupWithPadding" icon=""    
+    beforeOpen="" afterOpen=""
+		beforeClose="" afterClose="handleAfterClose">
+        <content>
+             <VBox id="closeHUVBox">          
+            <Label id="closeHULabel" text="Pedana" labelFor="pedanatoClose" design="Bold" />
+            <Input id="pedanatoClose" visible="true" required="true"/>  
+            <Label id="closeHUOrderLabel" text="Ordine" labelFor="orderToClose" design="Bold" />
+            <Input id="orderToClose" required="true" />  
+             </VBox>     
+        </content>
+        <buttons>
+            <Button id="closeHUClearButton" text="Clear" icon="sap-icon://clear-filter" press="_handleBtCloseHUClear" />
+            <Button id="closeHUOkButton" text="{i18n>OK}" icon="sap-icon://accept" press="_handleBtCloseHUOk" /> 
+            <Button id="closeHUCancelButton" text="{i18n>Chiudere}" icon="sap-icon://decline" press="_handleBtCloseHUPopUp" />
+                      
+        </buttons>
+    </Dialog>
+</core:FragmentDefinition>

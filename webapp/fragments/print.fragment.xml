@@ -5,7 +5,7 @@
         <content>
              <VBox>          
             <Label	text="Pedana" labelFor="pedana" design="Bold" />
-            <Input 	id="pedana" visible="true" enabled="false"/>  
+            <Input 	id="pedana" visible="true" enabled="true"/>  
             <Label	text="Ordine" labelFor="orderToprint" design="Bold" />
             <Input id="orderToprint" ></Input>            
              </VBox>     

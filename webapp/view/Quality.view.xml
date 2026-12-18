@@ -46,6 +46,11 @@
             <Label	text="SERIALE"	labelFor="sfc" design="Bold" />
             <Label id="sfc" text="" design="Bold" class="custom-font-20"/>
             <Input id="orderPedana" visible="false" />
+             <Input id="huCompleted" visible="false" />
+             <Input id="sideControl" visible="false" />
+             <Input id="faccia1" visible="false" />
+             <Input id="faccia2" visible="false" />
+             <Input id="monoDecor" visible="false" />
             </VBox>
             <VBox class="sapUiSmallMargin">            
             </VBox>
@@ -55,7 +60,17 @@
             </VBox>
             <VBox class="sapUiSmallMargin">            
             </VBox>
+            <VBox>
+            <Label	text="COLLAUDO"	labelFor="collaudo" design="Bold" />
+            <Label id="collaudo" text="" design="Bold" class="custom-font-20"/>
+            </VBox>
+            <VBox class="sapUiSmallMargin">            
+            </VBox>
             <Button text="Stampa" press="onPrintPress" type="Emphasized" icon="sap-icon://print" class="custom-button"/>
+            <!-- <Button text="Stampa" press="onHUCompletedPress" type="Emphasized" icon="sap-icon://print" class="custom-button"/> -->
+             <!-- <Button text="HU Completed" press="onHUCompletedPress" type="Emphasized" icon="sap-icon://complete" class="custom-button"/> -->
+             <!-- <Button text="ADD Panel" press="onADDPanelPress" type="Emphasized" icon="sap-icon://add" class="custom-button"/> -->
+              <Button id="btnConfirmPanel" text="Confirm Panel" press="onConfirmPanelPress" type="Emphasized" icon="sap-icon://accept" class="custom-button" visible="false"/>
              </l:HorizontalLayout >                
              <l:HorizontalLayout ></l:HorizontalLayout >   
                 <HBox>
@@ -85,6 +100,9 @@
                         </t:Column>                                           
                     </t:columns>                   
                 </t:Table> 
+                <!-- <VBox id = "box2faccia" class="redWarningBox sapUiSmallMarginBegin" alignItems="Center" justifyContent="Center" width="290px" height="100px" visible="false">
+                     <Text text="DICHIARARE LA SECONDA FACCIA" class="blinkingWarning" textAlign="Center" wrapping="true" />
+                 </VBox> -->
                 <Toolbar>
                   <ToolbarSpacer></ToolbarSpacer>
                   <ToolbarSpacer></ToolbarSpacer>
@@ -160,6 +178,7 @@
         </content>
         <footer>
             <Toolbar>
+             <!-- <Button text="HU Completed" press="onHUCompletedPress" type="Emphasized" icon="sap-icon://complete" class="custom-button"/> -->
                 <!--<ToolbarSpacer/>-->
                 <!--<Button text="{i18n>Save}" press="btSavePress" type="Emphasized" icon="sap-icon://save" visible="{viewModel>/btSaveVisible}"/>-->
                 <!--<Button text="{i18n>Clear}" press="btClearChangesPress" type="Emphasized" icon="sap-icon://sys-cancel" visible="{viewModel>/btClearVisible}"/>-->

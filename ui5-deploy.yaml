@@ -20,6 +20,6 @@ builder:
           name: ZSCMQUALITY
           description: App di Qualità
           package: ZPP
-          transport: S4DK906125
+          transport: S4DK909721
         exclude:
           - /test/
